@@ -12,7 +12,7 @@ Name | What | When Live | Link to App | Link - other
 ---- | ---- | ---- | ---- | ----
 Ocean Market (from core team) | A marketplace to find, publish and trade data sets in the Ocean Network | Oct 2020 | [market.oceanprotocol.com](https://market.oceanprotocol.com) | [blog post](https://blog.oceanprotocol.com/ocean-market-an-open-source-community-marketplace-for-data-4b99bedacdc3)
 Data Market Cap | A platform that provides an analysis of the datatokens market | Nov 2020 | [datamarketcap.xyz](https://datamarketcap.xyz/) | ..
-Datapolis | A data-marketplace for buying, selling datasets and earning interests through staking | Jan 2020 | [datapolis.net](https://datapolis.net/) | [blog post](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
+Datapolis | A data-marketplace for buying, selling datasets and earning interests through staking | Jan 2021 | [datapolis.net](https://datapolis.net/) | [blog post](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
 rugpullindex.com | Ranks Ocean dataset pools based on risk of investment | Nov 2020 | [rugpullindex.com](https://rugpullindex.com/) | [rugpullindex.com](https://rugpullindex.com/)
 (add more) | .. | .. | ..
 
