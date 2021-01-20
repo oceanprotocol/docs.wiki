@@ -31,7 +31,7 @@ Bancor DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get Bancor
 
 ## Live Exchanges for OCEAN token
 
-These projects use OCEAN, but only in an exchange capacity. Rather than maintaining a list here, we refer the reader to:
+These projects use OCEAN, but only in an exchange capacity. Rather than maintaining a list here, we refer the reader to lists curated by others.
  * [CoinMarketCap list](https://coinmarketcap.com/currencies/ocean-protocol/markets/)
  * [CoinGecko list](https://www.coingecko.com/en/coins/ocean-protocol#markets)
 
