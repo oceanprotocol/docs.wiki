@@ -10,8 +10,8 @@ These projects leverage some of the core functionality. Typically this is by rea
 
 Name | What | Maturity | Links
 ---- | ---- | ---- | ----
-Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Beta, live Oct 2020 | [market.oceanprotocol.com app](https://market.oceanprotocol.com) 
-Datapolis | FIXME | FIXME | FIXME
+Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Beta, live Oct 2020 | [app: market.oceanprotocol.com](https://market.oceanprotocol.com) 
+Datapolis | FIXME | FIXME | [app: datapolis.net](https://datapolis.net/), [announcement](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
 rugpullindex.com | FIXME | FIXME | FIXME
 (add more) | .. | .. | ..
 
