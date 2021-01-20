@@ -10,9 +10,9 @@ These projects leverage some of the core functionality. Typically this is by rea
 
 Name | What | When Live | Links
 ---- | ---- | ---- | ----
-Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Oct 2020 | [app: market.oceanprotocol.com](https://market.oceanprotocol.com) 
+Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Oct 2020 | [app: market.oceanprotocol.com](https://market.oceanprotocol.com), [announcement](https://blog.oceanprotocol.com/ocean-market-an-open-source-community-marketplace-for-data-4b99bedacdc3)
 Datapolis | A data-marketplace for buying, selling datasets and earning interests through staking | Jan 2020 | [app: datapolis.net](https://datapolis.net/), [announcement](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
-rugpullindex.com | FIXME | FIXME | FIXME
+rugpullindex.com | Ranks Ocean dataset pools based on risk of investment | FIXME | [app/about: rugpullindex.com](https://rugpullindex.com/)
 (add more) | .. | .. | ..
 
 ## Live Projects Using Just OCEAN token
