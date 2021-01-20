@@ -4,7 +4,7 @@
 
 This wiki lists projects that use Ocean Protocol in some way. Feel free to add your own project here! 
 
-## Projects Using Ocean core functionality
+## Live Projects Using Ocean core functionality
 
 These projects leverage some of the core functionality. Typically this is by reading or writing on Ocean datatokens or data pools, but there are other ways too.
 
@@ -15,7 +15,7 @@ Datapolis | FIXME | FIXME | FIXME
 rugpullindex.com | FIXME | FIXME | FIXME
 (add more) | .. | .. | ..
 
-## Projects Using Just OCEAN token
+## Live Projects Using Just OCEAN token
 
 These projects use just OCEAN token, but do more than just exchanging it. This includes staking, and liquidity mining opportunities.
 
@@ -29,7 +29,7 @@ Bancor DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get [Banco
 
 
 
-## Exchanges for OCEAN token
+## Live Exchanges for OCEAN token
 
 These projects use OCEAN, but only in an exchange capacity. Rather than maintaining a list here, we refer the reader to:
  * [CoinMarketCap list](https://coinmarketcap.com/currencies/ocean-protocol/markets/)
