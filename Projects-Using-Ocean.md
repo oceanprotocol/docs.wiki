@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This wiki lists projects that use Ocean Protocol in some way. Feel free to add your own project here! 
+This wiki lists projects that use Ocean Protocol in some way. The projects must be *live*. Feel free to add your own project here! 
 
 ## Live Projects Using Ocean core functionality
 
@@ -35,9 +35,3 @@ These projects use OCEAN, but only in an exchange capacity. Rather than maintain
  * [CoinMarketCap list](https://coinmarketcap.com/currencies/ocean-protocol/markets/)
  * [CoinGecko list](https://www.coingecko.com/en/coins/ocean-protocol#markets)
 
-
-## Some Announcements, Nothing Live Yet
-
-Name | What | Maturity | Links
----- | ---- | ---- | ----
-AllianceBlock | Connect traditional finance (TradFi) to DeFi, using Ocean | WIP | [announcement](https://oceanprotocol.com/press/2020-11-23-allianceblock-partnership-decentralized-capital-markets-compliance)
