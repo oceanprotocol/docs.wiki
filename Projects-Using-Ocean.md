@@ -23,7 +23,7 @@ Name | What | When Live | Link to App | Link - other
 ---- | ---- | ---- | ---- | ----
 Secret Network | Stake OCEAN on bridge between Eth mainnet <> Secret network | Jan 2021 | [bridge.scrt.network](https://bridge.scrt.network/eth) | [blog post](https://blog-admin.scrt.network/secret-bridge-mining-is-live/)
 AllianceBlock | Stake OCEAN in AllianceBlock liquidity mining program | Jan 2021 | [lm.allianceblock.io](https://lm.allianceblock.io/) | [blog post](https://allianceblock.medium.com/ocean-protocol-joins-allianceblock-liquidity-mining-partnership-program-strengthening-economical-f3b265eba49)
-Balancer DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get Balancer Liquidity Mining rewards | Spring 2020 | [pools.balancer.exchange, filtered to OCEAN](https://pools.balancer.exchange/#/explore?token=0x967da4048cD07aB37855c090aAF366e4ce1b9F48) | [blog post](https://docs.balancer.finance/core-concepts/bal-liquidity-mining)
+Balancer DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get Balancer Liquidity Mining rewards | Spring 2020 | [pools.balancer.exchange](https://pools.balancer.exchange/#/explore?token=0x967da4048cD07aB37855c090aAF366e4ce1b9F48) | [blog post](https://docs.balancer.finance/core-concepts/bal-liquidity-mining)
 Bancor DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get Bancor Liquidity Miing rewards | Fall 2020 | [app.bancor.network](https://app.bancor.network/eth/data) | [blog post](https://blog.bancor.network/announcing-bnt-liquidity-mining-b30be90a008d#), [Bancor FAQ](https://docs.bancor.network/faqs)
 (add more) | .. | .. | ..
 
