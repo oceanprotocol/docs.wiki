@@ -4,19 +4,28 @@
 
 This wiki lists projects that use Ocean Protocol in some way. Feel free to add your own project here! 
 
-## Projects Using Ocean Protocol functionality (datatokens, etc)
+## Projects Using Ocean core functionality
 
-* Ocean Market - create / buy / sell / consume stake datatokens; stake OCEAN
-* Datapolis - FIXME
-* FIXME
+These projects leverage some of the core functionality. Typically this is by reading or writing on Ocean datatokens or data pools, but there are other ways too.
+
+Name | What | Maturity | Links
+---- | ---- | ---- | ----
+Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Live (beta) since Oct 2020 | https://market.oceanprotocol.com 
+Datapolis | FIXME | FIXME | FIXME
+rugpullindex.com | FIXME | FIXME | FIXME
+(add more) | .. | .. | ..
 
 ## Projects Using Just OCEAN token
 
-These projects use just OCEAN token, but more than just exchanging it.
+These projects use just OCEAN token, but do more than just exchanging it.
 
-* AllianceBlock - stake OCEAN for "data tunnels"
-* Secret Network - stake OCEAN
-* FIXME
+Name | What | Maturity | Links
+---- | ---- | ---- | ----
+AllianceBlock | FIXME | FIXME | FIXME
+Secret Network | FIXME | FIXME | FIXME
+(add more) | .. | .. | ..
+
+
 
 ## Exchanges for OCEAN token
 
