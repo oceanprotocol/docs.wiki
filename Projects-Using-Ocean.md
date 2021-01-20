@@ -10,8 +10,8 @@ These projects leverage some of the core functionality. Typically this is by rea
 
 Name | What | When Live | Links
 ---- | ---- | ---- | ----
-Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Live Oct 2020 | [app: market.oceanprotocol.com](https://market.oceanprotocol.com) 
-Datapolis | A data-marketplace for buying, selling datasets and earning interests through staking | Live Jan 2020 | [app: datapolis.net](https://datapolis.net/), [announcement](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
+Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Oct 2020 | [app: market.oceanprotocol.com](https://market.oceanprotocol.com) 
+Datapolis | A data-marketplace for buying, selling datasets and earning interests through staking | Jan 2020 | [app: datapolis.net](https://datapolis.net/), [announcement](https://akshay-ap95.medium.com/datapolis-79104b92cb70)
 rugpullindex.com | FIXME | FIXME | FIXME
 (add more) | .. | .. | ..
 
@@ -22,7 +22,7 @@ These projects use just OCEAN token, but do more than just exchanging it. This i
 Name | What | When Live | Links
 ---- | ---- | ---- | ----
 Secret Network | Stake OCEAN on bridge between Eth mainnet <> Secret network | Jan 2021 | [bridge.scrt.network app](https://bridge.scrt.network/eth), [announcement](https://blog-admin.scrt.network/secret-bridge-mining-is-live/)
-AllianceBlock | Stake OCEAN in AllianceBlock liquidity mining program | Live, Jan 2021 | [announcement](https://allianceblock.medium.com/ocean-protocol-joins-allianceblock-liquidity-mining-partnership-program-strengthening-economical-f3b265eba49)
+AllianceBlock | Stake OCEAN in AllianceBlock liquidity mining program | Jan 2021 | [announcement](https://allianceblock.medium.com/ocean-protocol-joins-allianceblock-liquidity-mining-partnership-program-strengthening-economical-f3b265eba49)
 Balancer DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get [Balancer Liquidity Mining](https://docs.balancer.finance/core-concepts/bal-liquidity-mining) rewards | Spring 2020 | [pools.balancer.exchange, filter by OCEAN](https://pools.balancer.exchange/#/explore?token=0x967da4048cD07aB37855c090aAF366e4ce1b9F48)
 Bancor DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get [Bancor Liquidity Mining](https://docs.bancor.network/faqs) rewards | Fall 2020 | FIXME
 (add more) | .. | .. | ..
