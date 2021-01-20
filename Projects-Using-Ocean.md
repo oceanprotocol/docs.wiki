@@ -11,7 +11,6 @@ These projects leverage some of the core functionality. Typically this is by rea
 Name | What | Maturity | Links
 ---- | ---- | ---- | ----
 Ocean Market | A marketplace to find, publish and trade data sets in the Ocean Network | Beta, live Oct 2020 | [market.oceanprotocol.com app](https://market.oceanprotocol.com) 
-AllianceBlock | Connect traditional finance (TradFi) to DeFi, using Ocean | WIP | [announcement](https://oceanprotocol.com/press/2020-11-23-allianceblock-partnership-decentralized-capital-markets-compliance)
 Datapolis | FIXME | FIXME | FIXME
 rugpullindex.com | FIXME | FIXME | FIXME
 (add more) | .. | .. | ..
@@ -37,4 +36,8 @@ These projects use OCEAN, but only in an exchange capacity. Rather than maintain
  * [CoinGecko list](https://www.coingecko.com/en/coins/ocean-protocol#markets)
 
 
+## Some Announcements, Nothing Live Yet
 
+Name | What | Maturity | Links
+---- | ---- | ---- | ----
+AllianceBlock | Connect traditional finance (TradFi) to DeFi, using Ocean | WIP | [announcement](https://oceanprotocol.com/press/2020-11-23-allianceblock-partnership-decentralized-capital-markets-compliance)
