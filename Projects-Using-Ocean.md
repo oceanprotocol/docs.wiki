@@ -22,7 +22,7 @@ These projects use just OCEAN token, but do more than just exchanging it. This i
 
 Name | What | Maturity | Links
 ---- | ---- | ---- | ----
-Secret Network | Stake OCEAN on bridge between Eth mainnet <> Secret network | Live, Jan 2021 | [bridge.scrt.network app](https://bridge.scrt.network/eth) [announcement](https://blog-admin.scrt.network/secret-bridge-mining-is-live/)
+Secret Network | Stake OCEAN on bridge between Eth mainnet <> Secret network | Live, Jan 2021 | [bridge.scrt.network app](https://bridge.scrt.network/eth), [announcement](https://blog-admin.scrt.network/secret-bridge-mining-is-live/)
 AllianceBlock | Stake OCEAN in AllianceBlock liquidity mining program | Live, Jan 2021 | [announcement](https://allianceblock.medium.com/ocean-protocol-joins-allianceblock-liquidity-mining-partnership-program-strengthening-economical-f3b265eba49)
 Balancer DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get [Balancer Liquidity Mining](https://docs.balancer.finance/core-concepts/bal-liquidity-mining) rewards | Live, spring 2020 | [pools.balancer.exchange, filter by OCEAN](https://pools.balancer.exchange/#/explore?token=0x967da4048cD07aB37855c090aAF366e4ce1b9F48)
 Bancor DEX | Stake OCEAN as a liquidity provider in any OCEAN-* pair, get [Bancor Liquidity Mining](https://docs.bancor.network/faqs) rewards | FIXME | FIXME
