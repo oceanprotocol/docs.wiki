@@ -4,7 +4,7 @@
 
 This wiki lists projects that use Ocean Protocol in some way. The projects must be *live*. Feel free to add your own project here! 
 
-## Live Projects Using Ocean core functionality
+## Live Projects Using Ocean Core Functionality
 
 These projects leverage some of the core functionality. Typically this is by reading or writing on Ocean datatokens or data pools, but there are other ways too.
 
